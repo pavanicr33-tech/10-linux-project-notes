@@ -5,93 +5,93 @@
 
 
 
-• ls: List files and directories.
+                • ls: List files and directories.
 
-• cd : change the current directory
+                • cd : change the current directory
 
-• pwd: print the current workiing directory
+                • pwd: print the current workiing directory
 
-• mkdir: create a new directory(after creating file named #mkdir devops to run #cd devops to check #pwd)
+                • mkdir: create a new directory(after creating file named #mkdir devops to run #cd devops to check #pwd)
 
-• rm filename :  Removes a file.
+                • rm filename :  Removes a file.
 
-• touch file.txt: Create an empty file
+                • touch file.txt: Create an empty file
 
-• rmdir directory : Removes an empty directory.
+                • rmdir directory : Removes an empty directory.
 
-• rm -r directory : Removes a directory and its contents.( 1.Create a directory  #mkdir 
-practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.txt file2.txt 4.Check the files  #ls  5.Go back one directory  #cd ..  6.Remove the directory and everything inside  #rm -r practice   6.Verify  #ls)
-
-
-•wc :Word, line, character, and byte count of a file.($ echo "Hello how are you" | wc
-
-      1       4      18
-
-)
+                • rm -r directory : Removes a directory and its contents.( 1.Create a directory  #mkdir 
+                practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.txt file2.txt 4.Check the files  #ls  5.Go back one directory  #cd ..  6.Remove the directory and everything inside  #rm -r practice   6.Verify  #ls)
 
 
-•wget :Download files from the web.
+                •wc :Word, line, character, and byte count of a file.($ echo "Hello how are you" | wc
+
+                    1       4      18
+
+                )
 
 
-•ln -s /path/to/[file_name] [link_name] :Create a symbolic link.
+                •wget :Download files from the web.
 
 
-• more [file_name] :View file content one screen at a time.
+                •ln -s /path/to/[file_name] [link_name] :Create a symbolic link.
 
 
-• head [file_name] :Display the first few lines of a file.
+                • more [file_name] :View file content one screen at a time.
 
-• tail [file_name] :Display the last few lines of a file.
 
-• gpg -c [file_name] :Encrypt a file.
+                • head [file_name] :Display the first few lines of a file.
 
-• gpg [file_name.gpg] :Decrypt a GPG-encrypted file.
+                • tail [file_name] :Display the last few lines of a file.
 
-• sudo :Execute a command with superuser privileges.
+                • gpg -c [file_name] :Encrypt a file.
 
-• locate :Find a file by its name.
+                • gpg [file_name.gpg] :Decrypt a GPG-encrypted file.
 
-• find :Search for files based on criteria.
+                • sudo :Execute a command with superuser privileges.
 
-• jobs :List current jobs.
+                • locate :Find a file by its name.
 
-•history :Show command history.
+                • find :Search for files based on criteria.
 
-•uname :Display system information (e.g., kernel version).
+                • jobs :List current jobs.
 
-•man :Display manual for a command.
+                •history :Show command history.
 
-•zip :Compress files into a ZIP archive. -unzip :Extract files from a ZIP archive.
+                •uname :Display system information (e.g., kernel version).
 
-•echo :Output text or variables to the screen.
+                •man :Display manual for a command.
 
-•hostname :Show or set the system's hostname.
+                •zip :Compress files into a ZIP archive. -unzip :Extract files from a ZIP archive.
 
-•chmod :Change file permissions.
+                •echo :Output text or variables to the screen.
 
-•chown :Change file ownership.
+                •hostname :Show or set the system's hostname.
 
-•grep :Search for patterns within files.
+                •chmod :Change file permissions.
 
-•tar :Archive multiple files into one.
+                •chown :Change file ownership.
 
-•mount :Mount a filesystem.
+                •grep :Search for patterns within files.
 
-•diff :Compare the contents of two files.
+                •tar :Archive multiple files into one.
 
-•whoami :Display the current user.
+                •mount :Mount a filesystem.
 
-•sort :Sort lines of text files.
+                •diff :Compare the contents of two files.
 
-•export :Set environment variables.
+                •whoami :Display the current user.
 
-•ssh :Securely connect to a remote machine.
+                •sort :Sort lines of text files.
 
-•service :Manage system services.
+                •export :Set environment variables.
 
-•awk :Pattern scanning and text processing.
+                •ssh :Securely connect to a remote machine.
 
-•sed :Stream editor for filtering and transforming text.
+                •service :Manage system services.
+
+                •awk :Pattern scanning and text processing.
+
+                •sed :Stream editor for filtering and transforming text.
 
 
 
@@ -101,17 +101,17 @@ practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.t
 
 
 
-•cat :View the contents of a file.
+                •cat :View the contents of a file.
 
-•less :View file contents with backward/forward navigation.
+                •less :View file contents with backward/forward navigation.
 
-•more :View file contents one screen at a time.
+                •more :View file contents one screen at a time.
 
-•nano :Simple text editor.
+                •nano :Simple text editor.
 
-•vim :Advanced text editor with many features.
+                •vim :Advanced text editor with many features.
 
-•gedit :Graphical text editor for GNOME.
+                •gedit :Graphical text editor for GNOME.
 
 
 
@@ -122,17 +122,17 @@ practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.t
 
 
 
-•ps :Display running processes.
+                    •ps :Display running processes.
 
-•top :Show real-time system processes and resource usage.
+                    •top :Show real-time system processes and resource usage.
 
-•kill :Terminate a process by its PID.
+                    •kill :Terminate a process by its PID.
 
-•killall :Kill processes by name.
+                    •killall :Kill processes by name.
 
-•pstree :Show running processes as a tree.
+                    •pstree :Show running processes as a tree.
 
-•htop :Interactive process viewer (more detailed than top).
+                    •htop :Interactive process viewer (more detailed than top).
 
 
 4.System Information
@@ -140,17 +140,17 @@ practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.t
 
 
 
-•uname :Show system information.
+                    •uname :Show system information.
 
-•df :Report file system disk space usage.
+                    •df :Report file system disk space usage.
 
-•du :Display disk usage of files or directories.
+                    •du :Display disk usage of files or directories.
 
-•free :Show available memory and swap usage.
+                    •free :Show available memory and swap usage.
 
-•lscpu :Display CPU architecture information.
+                    •lscpu :Display CPU architecture information.
 
-•lsblk :List information about block devices.
+                    •lsblk :List information about block devices.
 
 
 5.User and Group Management
@@ -158,54 +158,54 @@ practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.t
 
 
 
-•passwd :Change user password.
+                    •passwd :Change user password.
 
-•useradd :Create a new user.
+                    •useradd :Create a new user.
 
-•usermod :Modify a user account.
+                    •usermod :Modify a user account.
 
-•groupadd :Add a new group.
+                    •groupadd :Add a new group.
 
-•groupdel :Delete a group.
+                    •groupdel :Delete a group.
 
-•groups :Show groups a user belongs to.
+                    •groups :Show groups a user belongs to.
 
-•id :Display user and group IDs.
+                    •id :Display user and group IDs.
 
 
 
 Network Configuration and Monitoring
 
 
-•ifconfig :Display or configure network interfaces.
+                    •ifconfig :Display or configure network interfaces.
 
-•ip :Show/manipulate routing, devices, and network interfaces.
+                    •ip :Show/manipulate routing, devices, and network interfaces.
 
-•ping :Test the reachability of a network host.
+                    •ping :Test the reachability of a network host.
 
-•netstat :Network statistics and connections.
+                    •netstat :Network statistics and connections.
 
-•ss :Show socket statistics.
+                    •ss :Show socket statistics.
 
-•traceroute :Show the path packets take to a network host.
+                    •traceroute :Show the path packets take to a network host.
 
-•ssh :Securely log in to a remote machine.
+                    •ssh :Securely log in to a remote machine.
 
-•nc :Netcat utility for reading/writing data across network connections.
+                    •nc :Netcat utility for reading/writing data across network connections.
 
-•ip addr show :Show IP addresses assigned to interfaces.
+                    •ip addr show :Show IP addresses assigned to interfaces.
 
-•netstat -pnltu :List listening ports.
+                    •netstat -pnltu :List listening ports.
 
-•netstat -nutlp :Show TCP and UDP connections.
+                    •netstat -nutlp :Show TCP and UDP connections.
 
-•whois [domain] :Get information about a domain.
+                    •whois [domain] :Get information about a domain.
 
-•dig [domain] :DNS lookup for a domain.
+                    •dig [domain] :DNS lookup for a domain.
 
-•host [domain] :DNS lookup.
+                    •host [domain] :DNS lookup.
 
-•nslookup :Query Internet name servers.
+                    •nslookup :Query Internet name servers.
 
 6.Package Management
 
@@ -214,34 +214,34 @@ Network Configuration and Monitoring
 
 
 
-•apt-get :Package management for Debian-based distributions.
+                        •apt-get :Package management for Debian-based distributions.
 
-•apt :High-level interface for the APT package manager.
+                        •apt :High-level interface for the APT package manager.
 
-•yum :Package manager for RHEL/CentOS-based systems.
+                        •yum :Package manager for RHEL/CentOS-based systems.
 
-•dnf :Newer package manager for Fedora/RHEL/CentOS.
+                        •dnf :Newer package manager for Fedora/RHEL/CentOS.
 
-•rpm :Install, update, or remove packages in RPM-based systems.
+                        •rpm :Install, update, or remove packages in RPM-based systems.
 
-•dpkg :Package management for Debian-based systems.
+                        •dpkg :Package management for Debian-based systems.
 
-•snap :Manage snap packages.
+                        •snap :Manage snap packages.
 
-•zypper :Package manager for openSUSE and SUSE.
+                        •zypper :Package manager for openSUSE and SUSE.
 
 7.File Permission
 
 
 
 
-•4-read (r) :Read permission for a file or directory.
+                        •4-read (r) :Read permission for a file or directory.
 
-•2-write (w) :Write permission for a file or directory.
+                        •2-write (w) :Write permission for a file or directory.
 
-•1-execute (x) :Execute permission for a file or directory.
+                        •1-execute (x) :Execute permission for a file or directory.
 
-•777 : Everyone has full permission.
+                        •777 : Everyone has full permission.
 
 
 8.Backup Automation
@@ -249,11 +249,11 @@ Network Configuration and Monitoring
 
 
 
-•cron :Automate scheduled tasks.
+                            •cron :Automate scheduled tasks.
 
-•system-config :Configures system services (often distribution-specific).
+                            •system-config :Configures system services (often distribution-specific).
 
-•firewalld :Manage firewall rules in Linux. -stickybit :Special permission flag for 
+                            •firewalld :Manage firewall rules in Linux. -stickybit :Special permission flag for 
 
-•restricting directory deletion.
+                            •restricting directory deletion.
 
