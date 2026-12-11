@@ -1,6 +1,10 @@
 1. File and Directory Management
 
 
+
+
+
+
 • ls: List files and directories.
 
 • cd : change the current directory
@@ -91,7 +95,10 @@ practice   2.Enter the directory #cd practice 3.Create two files  #touch file1.t
 
 
 
-File Viewing and Editing
+2.File Viewing and Editing
+
+
+
 
 
 •cat :View the contents of a file.
@@ -108,7 +115,11 @@ File Viewing and Editing
 
 
 
-Process Management
+3.Process Management
+
+
+
+
 
 
 •ps :Display running processes.
@@ -124,7 +135,9 @@ Process Management
 •htop :Interactive process viewer (more detailed than top).
 
 
-System Information
+4.System Information
+
+
 
 
 •uname :Show system information.
@@ -140,7 +153,9 @@ System Information
 •lsblk :List information about block devices.
 
 
-User and Group Management
+5.User and Group Management
+
+
 
 
 •passwd :Change user password.
@@ -192,7 +207,12 @@ Network Configuration and Monitoring
 
 •nslookup :Query Internet name servers.
 
-Package Management
+6.Package Management
+
+
+
+
+
 
 •apt-get :Package management for Debian-based distributions.
 
@@ -210,7 +230,10 @@ Package Management
 
 •zypper :Package manager for openSUSE and SUSE.
 
-File Permission
+7.File Permission
+
+
+
 
 •4-read (r) :Read permission for a file or directory.
 
@@ -221,7 +244,10 @@ File Permission
 •777 : Everyone has full permission.
 
 
-Backup Automation
+8.Backup Automation
+
+
+
 
 •cron :Automate scheduled tasks.
 
